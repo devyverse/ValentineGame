@@ -9,7 +9,8 @@ Valentine Game
 - [Roadmap](#roadmap)
 - [Contribuer](#contribuer)
 - [Licence](#licence)
-## 👀 Aperçu
-![Screenshot](images/assets/UI-valentinegame.png)
-#licence
 
+## 👀 Aperçu
+![Screenshot](assets/images/UI-valentinegame.png)
+
+## Installation
