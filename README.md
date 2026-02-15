@@ -10,6 +10,6 @@ Valentine Game
 - [Contribuer](#contribuer)
 - [Licence](#licence)
 ## 👀 Aperçu
-![Screenshot](./assets/UI-valentingame.png)
+![Screenshot](images/assets/UI-valentingame.png)
 #licence
 
