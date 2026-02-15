@@ -2,7 +2,7 @@
 Valentine Game
 
 ## 📚 Sommaire
-- [Aperçu](#aperçu)
+- [Interface UI/UX](#interfaceUI/UX)
 - [Installation](#installation)
 - [Utilisation](#utilisation)
 - [Technologies](#technologies)
@@ -10,7 +10,7 @@ Valentine Game
 - [Contribuer](#contribuer)
 - [Licence](#licence)
 
-## 👀 Aperçu
+## 👀 Interface UI/UX
 ![Screenshot](assets/images/UI-valentinegame.png)
 
 ## Installation
