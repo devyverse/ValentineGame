@@ -1,0 +1,208 @@
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #ff9a9e, #f6416c 40%, #1e1e2f 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 20px;
+    }
+
+    h1 {
+      margin-top: 10px;
+      font-size: 2.2rem;
+      text-align: center;
+    }
+
+    .subtitle {
+      margin-top: 8px;
+      font-size: 1rem;
+      opacity: 0.9;
+      text-align: center;
+    }
+
+    .game-container {
+      margin-top: 20px;
+      position: relative;
+      width: 90vw;
+      max-width: 800px;
+      height: 450px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: rgba(0, 0, 0, 0.25);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+      cursor: crosshair;
+    }
+
+    .info-bar {
+      margin-top: 12px;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+    }
+
+    .info-bar span {
+      background: rgba(0, 0, 0, 0.35);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .heart {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      background: #ff4b6e;
+      transform: rotate(-45deg);
+      cursor: pointer;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      background: #ff4b6e;
+      border-radius: 50%;
+    }
+
+    .heart::before {
+      top: -30px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: 30px;
+      top: 0;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) rotate(-45deg); }
+      50% { transform: translateY(-15px) rotate(-45deg); }
+      100% { transform: translateY(0) rotate(-45deg); }
+    }
+
+    .crosshair {
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.8);
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      display: none;
+    }
+
+    .crosshair::before,
+    .crosshair::after {
+      content: "";
+      position: absolute;
+      background: rgba(255, 255, 255, 0.8);
+    }
+
+    .crosshair::before {
+      width: 2px;
+      height: 40px;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+    }
+
+    .crosshair::after {
+      width: 40px;
+      height: 2px;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+    }
+
+    .btn {
+      margin-top: 16px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: none;
+      background: #ff4b6e;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);
+      background: #ff6f8a;
+    }
+
+    .btn:active {
+      transform: translateY(0);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+    }
+
+    .final-message {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 1.3rem;
+      line-height: 1.5;
+      max-width: 600px;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+
+    .final-message.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .choices {
+      margin-top: 14px;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .choice-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .choice-yes {
+      background: #00c896;
+      color: #fff;
+    }
+
+    .choice-no {
+      background: #222;
+      color: #fff;
+    }
+
+    .answer-text {
+      margin-top: 10px;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.7rem;
+      }
+      .game-container {
+        height: 360px;
+      }
+    }

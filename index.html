@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content ="width=device-width, initial-scale=1.0">
+  <title>Jeu Saint-Valentin 💘</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Canvas 3D -->
+  <canvas id="bg3d"></canvas>
+
+  <!-- Contenu du jeu -->
+  <div class="content">
+    <h1>Jeu de tir spécial Saint-Valentin 💘</h1>
+    <p class="subtitle">Tire sur les cœurs et découvre ma question…</p>
+
+    <div id="game" class="game-container"></div>
+
+    <div class="info-bar">
+      <span>Score : <strong id="score">0</strong></span>
+      <span>Temps : <strong id="time">20</strong>s</span>
+    </div>
+
+    <button id="startBtn" class="btn">Lancer la partie</button>
+
+    <div id="finalMessage" class="final-message"></div>
+  </div>
+<!--  <script async src="https://unpkg.com/es-module-shims@1.8.0/dist/es-module-shims.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@<version>/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@<version>/examples/jsm/"
+  }
+}
+</script>-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+  <script src=" ../libs/three.js"></script>
+  <script src="js/game.js" defer></script>
+  <script src="js/threeD.js" defer></script>
+</body>
+</html>
+
